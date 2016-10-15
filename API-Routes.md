@@ -1,3 +1,3 @@
-**View information about a randomized item in a shop in JSON:**
+**Returns information about a randomized shop item:**
 
 `GET	/shops/:shop_id/items/random(.:format)`
